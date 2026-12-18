@@ -1,0 +1,40 @@
+name: Reference implementation bug
+description: A reproducible bug in references/reference-src (the C# WinForms/DWM reference build).
+title: "[ref] "
+labels: ["reference"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please only report bugs reproducible with the unmodified reference implementation.
+        Include your Windows version, display layout, DPI scaling, and the source app you tried to mirror.
+  - type: input
+    id: env
+    attributes:
+      label: Windows version / architecture / DPI scaling
+      placeholder: e.g. Windows 11 23H2 x64, 150%, 2880×1800 + 2560×1440 extended
+    validations:
+      required: true
+  - type: input
+    id: sourceapp
+    attributes:
+      label: Source application(s) being mirrored
+      placeholder: e.g. PowerPoint 2021, Chrome 130, VS Code
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected / actual
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else (logs, screenshots, whether it is a known limitation in design-and-limitations.md)

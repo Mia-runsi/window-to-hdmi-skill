@@ -1,0 +1,39 @@
+name: Skill flow issue
+description: The agent misread SKILL.md, probes failed, or the workflow/instructions are unclear.
+title: "[skill] "
+labels: ["skill-flow"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for problems with the skill instructions / workflow itself.
+        For problems with the reference C# implementation, use the other template.
+  - type: input
+    id: agent
+    attributes:
+      label: Which agent / client
+      placeholder: e.g. Claude Code, Codex, 豆包工作模式, other
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: What did you ask the agent?
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened vs. what you expected
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Windows version / PowerShell version
+      placeholder: e.g. Windows 11 24H2 x64, pwsh 7.6
+  - type: textarea
+    id: probe
+    attributes:
+      label: Output of scripts/probe-env.ps1
+      render: text
